@@ -1,0 +1,28 @@
+.wager-tools{margin:8px 0;border:1px solid #405677;border-radius:10px;}
+.wager-tools summary{padding:9px 10px;cursor:pointer;color:#d4e4ff;}
+.action-panel .wager-tools .wager-row{padding:0 10px 10px;}
+.wager-added{flex-basis:100%;}
+.hint-control{min-height:34px;font-size:12px;}
+.decision-hint{margin:7px 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#c3d7ee;font-size:13px;}
+.table-finish,.lesson-finish{display:grid;gap:8px;}
+.home-continue{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:9px 0;color:#c3d4ec;font-size:13px;}
+@media(max-width:720px){
+ .home-banner{min-height:0;}
+ .home-copy{padding:18px 16px 3px;}
+ .home-copy h1{font-size:clamp(31px,10vw,50px);margin:0 0 7px;}
+ .home-copy p{font-size:14px;}
+ .home-copy .hero-actions{margin-top:11px;}
+ .home-copy .hero-actions button{min-height:43px;padding-inline:11px;}
+ .home-deck{min-height:105px;margin-left:24%;}
+ .home-card{width:53px;padding:4px;}
+ .home-card strong{font-size:29px;}
+ .home-deck .art-chip{width:50px;}
+ .home-deck .art-chip-back{width:40px;}
+ .table-screen .page-intro{margin-bottom:5px;}
+ .table-screen .action-panel .action-buttons button,.shared-table .action-buttons button{padding-inline:6px;min-height:47px;}
+ .table-screen .action-panel,.shared-table .action-panel{padding:9px;}
+}
+@media(max-width:420px){.home-copy .hero-actions{gap:6px;}.home-copy .hero-actions button{font-size:12px;padding-inline:8px;}.home-deck{min-height:98px;}}
+.training-cards{display:flex;flex-wrap:wrap;gap:6px;}
+.quick-training,.lesson-finish{margin-bottom:12px;}
+.replay-streets{margin-bottom:8px;}

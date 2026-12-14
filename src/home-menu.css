@@ -1,0 +1,23 @@
+.home-banner{display:grid;grid-template-columns:1fr .95fr;align-items:center;min-height:350px;position:relative;overflow:hidden;isolation:isolate;border:1px solid #53688a;border-radius:26px;background:radial-gradient(ellipse at 82% 50%,#345580,#1d304b 39%,transparent 68%),linear-gradient(130deg,#171e2b,#10151f);}
+.home-copy{position:relative;z-index:2;padding:clamp(22px,5vw,62px);}
+.home-copy h1{font-size:clamp(42px,6.2vw,82px);letter-spacing:-.06em;line-height:1;margin:10px 0 16px;}
+.home-copy p{color:#d2deef;max-width:37ch;font-size:clamp(15px,1.4vw,18px);line-height:1.55;}
+.home-deck{min-height:345px;position:relative;pointer-events:none;}
+.home-card{position:absolute;display:flex;flex-direction:column;justify-content:space-between;font-size:clamp(23px,3vw,40px);font-weight:800;top:17%;left:30%;width:clamp(90px,13vw,164px);aspect-ratio:3/4;padding:9%;border:1px solid white;border-radius:13px;background:linear-gradient(150deg,#fff,#d5e5fb);box-shadow:0 12px 25px #070d18a8;color:#142339;transform:rotate(11deg);}
+.home-card strong{align-self:center;font-size:clamp(44px,6vw,82px);}
+.home-card-back{left:16%;top:22%;transform:rotate(-18deg);color:#a73556;}
+.home-deck .chip-art{position:absolute;right:-12%;bottom:2%;width:60%;min-height:100px;transform:scale(.62);transform-origin:left bottom;}
+.home-deck .chip-orbit,.home-deck .art-spark{display:none;}
+.home-doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:16px 0;}
+.home-suit{font-size:48px;color:#a6c8ff;text-shadow:0 3px #203f67,0 0 17px #6099f3;align-self:center;margin-right:6%;}
+@media(max-width:720px){
+ .home-banner{grid-template-columns:1fr;min-height:auto;}
+ .home-copy{padding-bottom:8px;}
+ .home-deck{min-height:148px;margin-left:28%;}
+ .home-card{top:0;padding:8px;width:75px;}
+ .home-card-back{top:4%;}
+ .home-card strong{font-size:42px;}
+ .home-deck .chip-art{right:-2%;bottom:15%;transform:scale(.38);}
+ .home-doors{grid-template-columns:1fr;gap:8px;}
+}
+@media(min-width:721px) and (max-width:1000px){.home-doors .game-door>.door-art{right:1%;transform:scale(.74);}}

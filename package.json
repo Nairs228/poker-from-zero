@@ -1,0 +1,28 @@
+{
+  "name": "poker-from-zero",
+  "version": "2.6.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node server/build-version.ts",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test --test-isolation=none tests/*.test.mts",
+    "start": "npm run build && node --disable-warning=ExperimentalWarning server/run.ts",
+    "serve": "node --disable-warning=ExperimentalWarning server/run.ts",
+    "admin:bootstrap": "node server/bootstrap.ts"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

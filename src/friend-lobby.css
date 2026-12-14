@@ -1,0 +1,8 @@
+.friend-lobby {margin-top:16px;min-width:0;}
+.friend-lobby input,.friend-lobby select {max-width:100%;min-width:0;}
+.friend-lobby .friend-seats {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:7px;}
+.friend-seats li {display:grid;gap:4px;padding:8px;}
+.shared-table {display:grid;gap:12px;min-width:0;}
+@media(max-width:720px) {
+  .shared-table .table-disclosure summary {min-height:44px;}
+}
